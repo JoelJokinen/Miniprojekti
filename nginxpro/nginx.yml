@@ -13,8 +13,57 @@
         name: nginx
         state: present
 
-    - name: Eanble and start Nginx
+    - name: Start and enable Nginx
       service:
         name: nginx
         state: started
         enabled: true
+
+    - name: Copy Nginx configuration
+      template:
+        src: templates/nginx.conf.j2
+        dest: /etc/nginx/sites-available/nginx-project
+        owner: root
+        group: root
+        mode: '0644'
+      notify: Reload Nginx
+
+    - name: Enable Nginx site
+      file:
+        src: /etc/nginx/sites-available/nginx-project
+        dest: /etc/nginx/sites-enabled/nginx-project
+        state: link
+      notify: Reload Nginx
+
+    - name: Remove default Nginx site
+      file:
+        path: /etc/nginx/sites-enabled/default
+        state: absent
+      notify: Reload Nginx
+
+    - name: Create website directory
+      file:
+        path: /var/www/nginx-project
+        state: directory
+        owner: www-data
+        group: www-data
+        mode: '0755'
+
+    - name: Deploy website
+      copy:
+        src: files/index.html
+        dest: /var/www/nginx-project/index.html
+        owner: www-data
+        group: www-data
+        mode: '0644'
+
+
+
+
+
+
+  handlers:
+    - name: Reload Nginx
+      service:
+        name: nginx
+        state: reloaded
