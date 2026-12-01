@@ -54,3 +54,13 @@ Voidaan varmistaa ja nähdä lopputulos ajamalla erilaisia testejä, esimerkiksi
 
   Tietoturva:
   Käytetty UFW-palomuuria ja muutettu Nginxin tietoturva-asetuksia. 
+
+**Lähteet**
+
+- Karvinen, T. (2026). Palvelinten Hallinta. https://terokarvinen.com/palvelinten-hallinta/
+- Karvinen, T. (2026). Hello Ansible. https://terokarvinen.com/hello-ansible/
+- Karvinen, T. (2026). Apache installed with Ansible – quick notes. https://terokarvinen.com/apache-ansible/
+- Ansible Community Documentation. Working with Playbooks. https://docs.ansible.com/projects/ansible/latest/playbooks.html
+- NGINX. Beginner's Guide. https://nginx.org/en/docs/beginners_guide.html
+- Debian Wiki. Nginx Directory Structure. https://wiki.debian.org/Nginx/DirectoryStructure
+- Raspberry Pi Documentation. Firewalls using UFW. https://www.raspberrypi.com/documentation/security/ufw.html
