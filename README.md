@@ -10,7 +10,8 @@ Projektin lopputulos:
 
 **Tekijät**
 - Joel
-- Sebastiana
+- Sebastian
+  
 **Lisenssi**
   Tämä projekti on lisensoitu GNU GPL v3 -lisenssillä. Katso [LICENSE](LICENSE).
 **Lataaminen**
