@@ -6,7 +6,7 @@ Palvelintenhallinnan 2026 syksyn miniprojekti, nimimerkki Nginx Web Server Autom
 **Projektin tarkoituksena** on vähentää manuaalista työtä, poistaa konffausvirheet ja mahdollistaa käyttöönotto nopeasti ja yhdenmukaisesti. 
 
 Projektin lopputulos: 
-<img src="images/screenshot.png" alt="Nginx-verkkopalvelimen lopputulos" width="800">
+<img src="images/screenshot.jpg" alt="Nginx-verkkopalvelimen lopputulos" width="800">
 
 **Tekijät**
 - Joel
